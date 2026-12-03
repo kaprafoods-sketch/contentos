@@ -1,1 +1,4 @@
 .playwright-cli/
+# Uhire Capture explainer: rendered media shows real candidate data, internal only
+deliverables/uhire-capture-explainer/*.mp4
+deliverables/uhire-capture-explainer/*.wav

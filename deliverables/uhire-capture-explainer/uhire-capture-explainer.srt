@@ -1,0 +1,129 @@
+1
+00:00:00,600 --> 00:00:03,842
+Every unlocked Naukri
+profile costs a credit.
+
+2
+00:00:03,982 --> 00:00:07,031
+Retyping it into our portal
+costs you ten minutes.
+
+3
+00:00:08,107 --> 00:00:12,337
+Name, notice period,
+skills, education, CTC.
+
+4
+00:00:12,645 --> 00:00:16,424
+By hand it is slow, and small
+typos break our search later.
+
+5
+00:00:18,210 --> 00:00:22,403
+Uhire Capture sits next to the profile,
+reads it along with the CV,
+
+6
+00:00:22,443 --> 00:00:24,767
+and fills our candidate form.
+
+7
+00:00:24,917 --> 00:00:26,672
+You decide what gets saved.
+
+8
+00:00:28,300 --> 00:00:30,286
+Step one, once per browser.
+
+9
+00:00:30,520 --> 00:00:34,606
+In the portal, open your profile
+menu and choose Pair Extension.
+
+10
+00:00:34,885 --> 00:00:39,087
+Type the six letter code into
+Uhire Capture, and click Pair extension.
+
+11
+00:00:40,500 --> 00:00:43,387
+Step two. Open a profile on Resdex.
+
+12
+00:00:43,653 --> 00:00:48,697
+Uhire Capture reads the page, then fetches
+the attached CV and reads that too.
+
+13
+00:00:48,882 --> 00:00:51,073
+Every field shows where it came from.
+
+14
+00:00:51,113 --> 00:00:54,333
+Need the mobile number?
+Click View phone number yourself,
+
+15
+00:00:54,373 --> 00:00:55,504
+then Read again.
+
+16
+00:00:56,900 --> 00:00:59,320
+Step three. Check the notes at the top.
+
+17
+00:00:59,430 --> 00:01:04,160
+When the CV and the page disagree,
+the CV is used, and you see both.
+
+18
+00:01:04,350 --> 00:01:07,544
+If the page is more current,
+click Use page value.
+
+19
+00:01:07,857 --> 00:01:13,523
+Naukri shows CTC as one total, so confirm
+the fixed and variable split on your call.
+
+20
+00:01:14,900 --> 00:01:18,270
+Step four. Review,
+and click Save to Uhire.
+
+21
+00:01:18,390 --> 00:01:22,416
+If the candidate is already in Uhire,
+it will not be saved again.
+
+22
+00:01:22,572 --> 00:01:24,654
+Click Open in Uhire instead.
+
+23
+00:01:24,901 --> 00:01:28,713
+Download as Markdown keeps the full
+profile for our knowledge base.
+
+24
+00:01:30,400 --> 00:01:34,225
+So you know the limits. It never
+clicks View phone number for you.
+
+25
+00:01:34,265 --> 00:01:36,927
+It never saves until
+you click Save to Uhire.
+
+26
+00:01:36,967 --> 00:01:39,074
+And it never creates a duplicate.
+
+27
+00:01:40,835 --> 00:01:44,787
+Pair, read, check, save.
+If a field lands wrong, tell us,
+
+28
+00:01:44,827 --> 00:01:47,010
+and we fix the mapping once for everyone.
