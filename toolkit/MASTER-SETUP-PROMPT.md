@@ -19,7 +19,7 @@ To add more later, paste the prompt again with a different PACKS line. It skips 
 PACKS      = CORE, CONTENT, DESIGN        # any of: CORE, CONTENT, DESIGN, BUILD, RESEARCH, OFFICE, ALL
 FRAMEWORK  = superpowers                  # exactly one of: superpowers, gstack, gsd, bmad, ecc, none
 MODE       = install                      # audit-only | install
-TRIALS     = none                         # tier C tools to trial by number, e.g. 27, 28. Or: none
+TRIALS     = none                         # tier C tools to trial by number, e.g. 45, 58. Or: none
 ```
 
 ## ROLE
@@ -32,7 +32,7 @@ Act as a senior Claude Code infrastructure engineer. Set up my Claude Code envir
 2. Read every install script, setup script and hook before running it. If it sends data off the machine, edits shell profiles, proxies my Claude traffic, reads browser cookies, or asks for a credential, stop and ask me.
 3. Never type, print, store or ask me to paste an API key, token or password. Logins are done by me through OAuth or my own terminal.
 4. Do not overwrite or delete any existing setting, plugin, skill, hook, command or MCP server. Add only.
-5. One workflow framework only (the FRAMEWORK setting). Tools 1 to 7 in the BUILD pack compete with each other for the same job. Installing several makes Claude worse, not better.
+5. One workflow framework only (the FRAMEWORK setting). Tools 8 to 12 in the BUILD pack compete with each other for the same job. Installing several makes Claude worse, not better.
 6. One tool per job. Where the manifest lists alternatives (Playwright MCP vs Playwright CLI vs Puppeteer, the three design skills, the three token and memory tools), install the one marked default and list the rest as available.
 7. Install only tiers A and B of the selected PACKS, plus the numbers in TRIALS. The one tool named in FRAMEWORK is installed even if BUILD is not in PACKS. Tier C needs my explicit yes per tool. Tier D is skipped unless I name it. Tier R is reference only, never install.
 8. Prefer the official Claude Code plugin route (`claude plugin marketplace add`, `claude plugin install`) over git clone or global npm when both exist. Never install the same tool two ways.
@@ -128,7 +128,7 @@ Commands are starting points to check against the README, not instructions to ru
 
 ### BUILD
 
-Tools 8 to 14 are workflow frameworks. Install only the one named in FRAMEWORK.
+Tools 8 to 12 are workflow frameworks. Install only the one named in FRAMEWORK.
 
 | # | Tool | Repo | Tier | Starting command | Note |
 |---|---|---|---|---|---|
