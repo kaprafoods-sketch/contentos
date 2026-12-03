@@ -1,3 +1,4 @@
 # footage frames (real candidate data, internal only) and build output stay out of git
 assets/clips/
 build/
+__pycache__/
