@@ -1,0 +1,71 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+@font-face { font-family: "Instrument Serif"; src: url("assets/fonts/InstrumentSerif-Regular.ttf"); }
+:root {
+  --paper: #F3EEE4; --surface: #FFFDF8; --ink: #1F1C18; --muted: #77716A;
+  --accent: #C4623C; --track: rgba(31,28,24,.10);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: var(--paper); }
+#stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: var(--paper);
+  font-family: "Inter", sans-serif; color: var(--ink); -webkit-font-smoothing: antialiased; }
+#word, #verbs { position: absolute; left: 96px; font-family: "Instrument Serif", serif; font-size: 216px; line-height: 1; letter-spacing: -3px; white-space: nowrap; }
+#word { top: 236px; transform-origin: 0 0; }
+#verbs { top: 436px; height: 240px; width: 900px; overflow: hidden; color: var(--accent); }
+#verbs span { position: absolute; left: 0; top: 0; }
+#by { position: absolute; left: 0; width: 1080px; top: 968px; text-align: center; font-size: 40px; color: var(--muted); letter-spacing: .5px; }
+#surf { position: absolute; background: var(--surface); overflow: hidden;
+  box-shadow: 0 1px 0 rgba(31,28,24,.06), 0 28px 70px -28px rgba(60,40,20,.28); }
+#prompts { position: absolute; left: 52px; right: 160px; height: 60px; font-size: 44px; line-height: 60px; font-weight: 500; white-space: nowrap; }
+#prompts > div { position: absolute; left: 0; top: 0; }
+.caret { display: inline-block; width: 4px; height: 48px; background: var(--accent); vertical-align: -8px; margin-left: 4px; border-radius: 2px; }
+.pane { position: absolute; left: 52px; top: 184px; width: 784px; }
+.pane h2 { font-family: "Instrument Serif", serif; font-weight: 400; font-size: 104px; line-height: 1.1; letter-spacing: -1px; margin-bottom: 36px; }
+.pane p { font-size: 48px; line-height: 1.42; margin-bottom: 30px; }
+.pane .n { color: var(--muted); font-variant-numeric: tabular-nums; }
+#p2 { font-family: "JetBrains Mono", monospace; font-size: 39px; line-height: 1.8; white-space: pre; top: 210px; }
+#p2 .k { color: var(--accent); } #p2 .c { color: var(--muted); }
+.row { display: grid; grid-template-columns: 216px 1fr 190px; align-items: center; height: 104px; font-size: 46px; }
+.row .bar { height: 30px; border-radius: 15px; background: var(--track); overflow: hidden; }
+.row .bar i { display: block; height: 100%; border-radius: 15px; background: rgba(31,28,24,.34); transform-origin: 0 50%; }
+.row.lead .bar i { background: var(--accent); }
+.row .v { text-align: right; font-variant-numeric: tabular-nums; font-weight: 500; }
+.row.lead .v { color: var(--accent); }
+.cap { font-size: 30px; color: var(--muted); margin: 10px 0 40px; }
+#p3 { top: 196px; }
+#dot { position: absolute; background: var(--accent); border-radius: 50%; }
+#dot svg { position: absolute; left: 50%; top: 50%; width: 44px; height: 44px; margin: -22px 0 0 -22px; }
+.w { opacity: 0; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="word">Claude</div>
+  <div id="verbs"><span>listens.</span><span>writes.</span><span>codes.</span><span>analyses.</span></div>
+  <div id="by">by Anthropic</div>
+  <div id="surf">
+    <div id="prompts"><div></div><div></div><div></div><div></div></div>
+    <div class="pane" id="p1">
+      <h2>Launch plan</h2>
+      <p><span class="n">1&nbsp;&nbsp;</span>Lock the pricing page by Tuesday.</p>
+      <p><span class="n">2&nbsp;&nbsp;</span>Email the 1,238 people on the waitlist on Thursday.</p>
+      <p><span class="n">3&nbsp;&nbsp;</span>Post the demo, then answer replies for 48&nbsp;hours.</p>
+    </div>
+    <div class="pane" id="p2"></div>
+    <div class="pane" id="p3">
+      <div class="row lead"><span>Email</span><span class="bar"><i></i></span><span class="v" data-v="41.8"></span></div>
+      <div class="row"><span>Search</span><span class="bar"><i></i></span><span class="v" data-v="23.4"></span></div>
+      <div class="row"><span>Referral</span><span class="bar"><i></i></span><span class="v" data-v="17.9"></span></div>
+      <div class="row"><span>Social</span><span class="bar"><i></i></span><span class="v" data-v="6.2"></span></div>
+      <div class="cap">Sample data. Sign-up growth, Q3 against Q2.</div>
+      <p id="concl">Email grew fastest, up 41.8% on last quarter.</p>
+    </div>
+    <div id="dot"><svg viewBox="0 0 24 24" fill="none" stroke="#FFFDF8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5.5 11.5 12 5l6.5 6.5"/></svg></div>
+  </div>
+</div>
+<script src="reel.js"></script>
+</body>
+</html>
